@@ -62,7 +62,7 @@ The text, fonts, images, and persona content are stored locally. Interactive Arc
 | `dist/styles.css` | Afacad fonts, colors, rounded cards, spacing, desktop and mobile layouts |
 | `dist/app.js` | Page navigation, persona selection, journey expansion, lazy-loaded maps and fallback |
 | `dist/personas.js` | All three personas and fifteen journey stages from the supplied research |
-| `dist/assets/` | Self-hosted fonts, photograph, map thumbnails, wave pattern, and research PDF |
+| `dist/assets/` | Self-hosted fonts, photograph, map thumbnails, and wave pattern |
 
 The four pages use hash routes (`#home`, `#maps`, `#personas`, and `#resources`) so they work on ordinary static hosting. Persona selections can be linked directly, for example `#personas?person=sarah`. The assistance shortcut is `#resources?section=local-assistance`.
 
@@ -74,7 +74,7 @@ The four pages use hash routes (`#home`, `#maps`, `#personas`, and `#resources`)
 - Both maps share one page. “Find your next step” is on Resources.
 - No footer branding or Sources footer link.
 - One selected persona and journey at a time. Full persona information and journey details expand in place, including keyboard support.
-- No em dashes in page copy or the included research PDF. Preserve this punctuation preference when editing.
+- No em dashes in page copy. Preserve this punctuation preference when editing.
 
 ## Maps
 
@@ -91,7 +91,7 @@ Map thumbnails are the original 200 × 133 px ArcGIS item previews and are only 
 
 ## Research and reporting scope
 
-The personas and journeys are explicitly preliminary, illustrative research, not validated interview findings. Their full document is included in `dist/assets/personas-journeys.pdf`, with em dashes replaced by ordinary hyphens for this website copy. Proposed intake dashboards, request tracking, assignments, and analytics are research opportunities; this version does not claim to implement them.
+The personas and journeys are explicitly preliminary, illustrative research, not validated interview findings. All three personas and their journey details are available on the website. The original source PDF is omitted from this public repository. Proposed intake dashboards, request tracking, assignments, and analytics are research opportunities; this version does not claim to implement them.
 
 Sighting reports open the existing Squeal on Pigs form. Phone numbers use `tel:` links and the Agriculture email uses `mailto:`. This version does not collect personal data, submit reports itself, schedule providers, or promise service.
 
@@ -106,3 +106,4 @@ Sighting reports open the existing Squeal on Pigs form. Phone numbers use `tel:`
 ## Hosting
 
 This package runs independently on your computer. It contains no ChatGPT hosting configuration or sign-in integration. You can also publish the contents of `dist/` on any static host later. No environment variables, API keys, or database are needed.
+
