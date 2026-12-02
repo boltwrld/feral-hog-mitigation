@@ -1,0 +1,7 @@
+{
+  "name": "feral-hog-mitigation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A static website for the HumaniTech feral hog mitigation project."
+}
